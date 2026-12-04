@@ -11,8 +11,8 @@
   "assets": [
     {
       "file": "index.html",
-      "bytes": 2435,
-      "sha256": "f5d337cd3405ab65239116f9c323fe851bd6173e604b65a2fd001624473362d7"
+      "bytes": 2421,
+      "sha256": "cf5b6c82b3183b37d478a43e7e93fcc8b10ac596052a2c352e6679abc34cebec"
     },
     {
       "file": "styles.css",
@@ -31,8 +31,8 @@
     },
     {
       "file": "app.js",
-      "bytes": 36696,
-      "sha256": "3f6e00125c79a39056df93a023d114610d778126ef15e8946950f8627bbc6ed4"
+      "bytes": 36825,
+      "sha256": "2d4dd3819a745d008358d33fbf67468893fecb8ef494a4e7cef8b032fba5669f"
     },
     {
       "file": "assets/icon.svg",
@@ -43,6 +43,11 @@
       "file": "assets/dialog-torget.png",
       "bytes": 2680173,
       "sha256": "2986bf7bb716b30fde51beefa23a17346bf5dc85cba01e14a8fccdf4e83b6429"
+    },
+    {
+      "file": "assets/dialog-torget.webp",
+      "bytes": 362154,
+      "sha256": "22ff10940ca7fd9b83072692917cbf13e49645c2dbf2c6eb119e14f93d258be7"
     },
     {
       "file": ".nojekyll",
