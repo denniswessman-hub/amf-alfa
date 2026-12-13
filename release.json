@@ -1,43 +1,53 @@
 {
-  "version": "1.0.0",
-  "date": "2026-10-22",
+  "version": "1.1.0",
+  "date": "2026-12-13",
   "title": "AMF Alfa",
   "counts": {
     "modules": 6,
-    "questions": 60,
-    "scenarios": 6,
-    "lawCards": 27
+    "questions": 72,
+    "scenarios": 7,
+    "lawCards": 32
   },
   "assets": [
     {
       "file": "index.html",
-      "bytes": 2421,
-      "sha256": "cf5b6c82b3183b37d478a43e7e93fcc8b10ac596052a2c352e6679abc34cebec"
+      "bytes": 2536,
+      "sha256": "e087e689023ff851c1f43e2e1afa5c2ae044842252528655d4f51203000df5f4"
     },
     {
       "file": "styles.css",
-      "bytes": 22253,
-      "sha256": "619a8731522dbeeb41f60d9d834d96e8bcb8b0b837daf9655c02827a2dc08019"
+      "bytes": 29930,
+      "sha256": "c8f8b87b45890cd0c40f073e23d065f84421ff6112210edd8d7811a7677bb9b4"
     },
     {
       "file": "data.js",
-      "bytes": 29826,
-      "sha256": "c4c5d586744ac8ea538732fa1d293dc0742d606b74845e3293130b56e496761e"
+      "bytes": 32905,
+      "sha256": "fe11f086d23e53e87b0bb7dcdc873c86d6bdf1af39de89d4f59955a7e9c33db5"
     },
     {
       "file": "questions.js",
-      "bytes": 30914,
-      "sha256": "481ea4b5d708059285ea379f7bb9e524f8b92835638248fff7093c2c3c4ed0c1"
+      "bytes": 38979,
+      "sha256": "686a00840209df2a54e506c179c0dde30e6a59ffcfc70107a2d40676a3538f7d"
+    },
+    {
+      "file": "staketering.js",
+      "bytes": 21248,
+      "sha256": "815a41e120a7ae92ae52bc9ca5148cdec9ba83aec213efdb73e642c42bb959d2"
     },
     {
       "file": "app.js",
-      "bytes": 36825,
-      "sha256": "2d4dd3819a745d008358d33fbf67468893fecb8ef494a4e7cef8b032fba5669f"
+      "bytes": 39384,
+      "sha256": "798e9949998fdcbc24cd50008f0fda68bc5c76b8543f3a074c55af6353207dc0"
     },
     {
       "file": "assets/icon.svg",
       "bytes": 246,
       "sha256": "518b7dc872f5492914f675ebbc30d5a075a4c4c1972611f6df692baba0a3984c"
+    },
+    {
+      "file": "assets/staketering.svg",
+      "bytes": 6094,
+      "sha256": "c51e0be554cac73841dbbe4625f1ca5c1a5e23f3f35f48bc7030c1bd688e1efc"
     },
     {
       "file": "assets/dialog-torget.png",
